@@ -11,4 +11,4 @@ Useful resources:
 Potential  client-server framework that could be used [[Retrofit|http://square.github.io/retrofit/]]
 
 
-[[Raspberry Pi Server|http://www.instructables.com/id/Ultimate-Pi-Based-Home-Server/]]
+[[Raspberry Pi Server|https://www.raspberrypi.org/documentation/remote-access/web-server/nginx.md]]
