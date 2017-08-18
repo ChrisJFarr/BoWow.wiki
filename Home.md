@@ -9,3 +9,6 @@ Useful resources:
 [[Python Raspberry Pi Server|https://www.jeremymorgan.com/tutorials/python-tutorials/how-to-rest-api-python/]]
 
 Potential  client-server framework that could be used [[Retrofit|http://square.github.io/retrofit/]]
+
+
+[[Raspberry Pi Server|http://www.instructables.com/id/Ultimate-Pi-Based-Home-Server/]]
