@@ -7,3 +7,5 @@ Useful resources:
 [[Raspberry Pi Android App Communication|http://www.instructables.com/id/Raspberry-Pi-Android-App-communication/]]
 
 [[Python Raspberry Pi Server|https://www.jeremymorgan.com/tutorials/python-tutorials/how-to-rest-api-python/]]
+
+Potential  client-server framework that could be used [[Retrofit|http://square.github.io/retrofit/]]
