@@ -5,3 +5,4 @@ Useful resources:
 [[SO:How to interract android applications with a raspberry PI …?|https://stackoverflow.com/questions/15069857/how-to-interract-android-applications-with-a-raspberry-pi]]
 
 [[Raspberry Pi Android App Communication|http://www.instructables.com/id/Raspberry-Pi-Android-App-communication/]]
+[[Python Raspberry Pi Server|https://www.jeremymorgan.com/tutorials/python-tutorials/how-to-rest-api-python/]]
