@@ -10,5 +10,8 @@ Useful resources:
 
 Potential  client-server framework that could be used [[Retrofit|http://square.github.io/retrofit/]]
 
+## Actual Links Used for Server Setup
 
-[[Raspberry Pi Server|https://www.raspberrypi.org/documentation/remote-access/web-server/nginx.md]]
+[[Server Version Apache|https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md]]
+
+[[Server Setup|http://my-music.mine.nu/images/rpi_raspianwheezy_setup.pdf]]
