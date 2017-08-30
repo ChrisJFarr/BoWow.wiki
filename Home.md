@@ -25,6 +25,9 @@
   - GET:  `http://xxx.xxx.x.xxx/<text_file_name>.txt` OR `http://xxx.xxx.x.xxx/<json_file_name>.json`
   - POST: `http://xxx.xxx.x.xxx/<php_file_name>.php`
 
+## Prototype screens
+Go to this link to view/modify ui: https://pr.to/B478GA/
+
 ### Other Useful resources:
 
 [[SO:How to interract android applications with a raspberry PI …?|https://stackoverflow.com/questions/15069857/how-to-interract-android-applications-with-a-raspberry-pi]]
