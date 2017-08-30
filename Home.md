@@ -26,7 +26,7 @@
   - POST: `http://xxx.xxx.x.xxx/<php_file_name>.php`
 
 ## Prototype screens
-Go to this link to view/modify ui: https://pr.to/B478GA/
+Go to this link to view proposed ui: [Request-Response UI Mock|https://pr.to/B478GA/]
 
 ### Other Useful resources:
 
