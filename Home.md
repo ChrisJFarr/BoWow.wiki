@@ -1,4 +1,4 @@
-### Welcome to the BowWow wiki!
+# Welcome to the BowWow wiki!
 
 ## Actual Links Used for Server Setup
 
@@ -25,7 +25,7 @@
   - GET:  `http://xxx.xxx.x.xxx/<text_file_name>.txt` OR `http://xxx.xxx.x.xxx/<json_file_name>.json`
   - POST: `http://xxx.xxx.x.xxx/<php_file_name>.php`
 
-# Other Useful resources:
+### Other Useful resources:
 
 [[SO:How to interract android applications with a raspberry PI …?|https://stackoverflow.com/questions/15069857/how-to-interract-android-applications-with-a-raspberry-pi]]
 
