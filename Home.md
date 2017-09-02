@@ -49,3 +49,8 @@ Potential  client-server framework that could be used [[Retrofit|http://square.g
 [[Streaming video over Pi|http://www.instructables.com/id/How-to-Make-Raspberry-Pi-Webcam-Server-and-Stream-/]]
 
 [[Playing video on Raspberry Pi||https://www.raspberrypi.org/documentation/usage/video/]]
+
+
+### Feeding camera stream into python app
+
+[[open cv and picamera|http://picamera.readthedocs.io/en/release-1.10/recipes1.html]]
