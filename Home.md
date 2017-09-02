@@ -40,4 +40,6 @@ Potential  client-server framework that could be used [[Retrofit|http://square.g
 
 ### Raspberry Pi Video/picamera Python
 
+[[Raspberry Pi picamera module|https://www.raspberrypi.org/documentation/usage/camera/python/README.md]]
 [[Video format conversions|http://raspi.tv/2013/another-way-to-convert-raspberry-pi-camera-h264-output-to-mp4]]
+[[Streaming video over Pi|http://www.instructables.com/id/How-to-Make-Raspberry-Pi-Webcam-Server-and-Stream-/]]
