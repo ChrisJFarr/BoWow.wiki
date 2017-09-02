@@ -37,3 +37,7 @@ Go to this link to view proposed ui: [[Request-Response UI Mock|https://pr.to/B4
 [[Python Raspberry Pi REST API|https://www.jeremymorgan.com/tutorials/python-tutorials/how-to-rest-api-python/]]
 
 Potential  client-server framework that could be used [[Retrofit|http://square.github.io/retrofit/]]
+
+### Raspberry Pi Video/picamera Python
+
+[[Video format conversions|http://raspi.tv/2013/another-way-to-convert-raspberry-pi-camera-h264-output-to-mp4]]
