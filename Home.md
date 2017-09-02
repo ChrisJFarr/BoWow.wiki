@@ -44,4 +44,6 @@ Potential  client-server framework that could be used [[Retrofit|http://square.g
 
 [[Video format conversions|http://raspi.tv/2013/another-way-to-convert-raspberry-pi-camera-h264-output-to-mp4]]
 
+[[Running conversion from python syntax|https://raspberrypi.stackexchange.com/questions/17017/how-insert-a-command-line-command-in-python-script/17029]]
+
 [[Streaming video over Pi|http://www.instructables.com/id/How-to-Make-Raspberry-Pi-Webcam-Server-and-Stream-/]]
