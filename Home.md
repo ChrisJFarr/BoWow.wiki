@@ -59,3 +59,6 @@ Potential  client-server framework that could be used [[Retrofit|http://square.g
 [[connecting dc motor to Arduino|https://www.allaboutcircuits.com/projects/control-a-motor-with-an-arduino/]]
 
 [[connecting Arduino Uno to Raspberry Pi|https://conoroneill.net/connecting-an-arduino-to-raspberry-pi-for-the-best-of-both-worlds/]]
+
+### Raspberry Pi
+[[Raspberry Pi and Arduino Robot Platform|http://www.instructables.com/id/How-to-Make-a-ArduinoRaspberry-Pi-Robot-Platform/]]
