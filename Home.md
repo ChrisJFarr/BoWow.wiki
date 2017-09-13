@@ -54,3 +54,7 @@ Potential  client-server framework that could be used [[Retrofit|http://square.g
 ### Feeding camera stream into python app
 
 [[open cv and picamera|http://picamera.readthedocs.io/en/release-1.10/recipes1.html]]
+
+### Arduino Uno
+[[connecting dc motor to Arduino|https://www.allaboutcircuits.com/projects/control-a-motor-with-an-arduino/]]
+
