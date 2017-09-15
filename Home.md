@@ -66,3 +66,6 @@ Potential  client-server framework that could be used [[Retrofit|http://square.g
 
 ### Raspberry Pi
 [[Raspberry Pi and Arduino Robot Platform|http://www.instructables.com/id/How-to-Make-a-ArduinoRaspberry-Pi-Robot-Platform/]]
+
+### Uno/Pi/Python
+[[Control your Arduino via Python with your Raspberry Pi|http://www.akeric.com/blog/?p=2420]]
