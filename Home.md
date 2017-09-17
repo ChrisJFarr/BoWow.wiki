@@ -72,3 +72,5 @@ Potential  client-server framework that could be used [[Retrofit|http://square.g
 
 ### Object Tracking
 [[Object Tracking using OpenCV|https://www.learnopencv.com/object-tracking-using-opencv-cpp-python/]]
+
+[[Object Tracking using OpenCV tutorial|http://www.pyimagesearch.com/2015/09/21/opencv-track-object-movement/]]
