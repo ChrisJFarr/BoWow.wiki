@@ -69,3 +69,6 @@ Potential  client-server framework that could be used [[Retrofit|http://square.g
 
 ### Uno/Pi/Python
 [[Control your Arduino via Python with your Raspberry Pi|http://www.akeric.com/blog/?p=2420]]
+
+### Object Tracking
+[[Object Tracking using OpenCV|https://www.learnopencv.com/object-tracking-using-opencv-cpp-python/]]
