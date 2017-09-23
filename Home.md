@@ -1,5 +1,16 @@
 # Welcome to the BowWow wiki!
 
+## Installing raspbian and setting up
+
+* Put the SD card in your windows machine (Well if you are using the windows OS)
+* Get the latest raspbian image from this page [[Download Rapbian|https://www.raspberrypi.org/downloads/]]
+* Install win32DiskImager from this page on your windows machine... If that is the OS you are using to flash the image 
+  [[Download Win32 Disk Imager|https://sourceforge.net/projects/win32diskimager/]]
+* Run the application with the selected SD card and the image just downloaded. First Write and then Verify
+* YAY! Its flashed..
+* Now turn it on in the PI
+* 
+
 ## Actual Links Used for Server Setup
 
 [[Server Version Apache|https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md]]
