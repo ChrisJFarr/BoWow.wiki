@@ -1,57 +1,55 @@
-# Create environment that simulates the real environment
+## Create virtual environment that simulates the real environment for Agent training
 
-# Create two environments:
-# One for moving across ground, another for tilting camera up and down
-# Can these work at the same time in order to train agent in simulated environment?
-# Instead of two, add dimension by simply requiring robot to tilt camera if
-# dog on couch, bed, chair, etc. And have a view high, view low robot variable
-# If within certain proximity, robot must tilt to view on top
-# Basically, figure out how to incorporate tilt/high/low in the 2D world
+### Robot inputs from environment
+* Camera feed -> target detection, obstacle detection, object detection, object measurement
 
-# Moving Environment
-# Objectives:
-# Maximize time with dog in view "recording" time
-# Minimize moves required to keep dog in view, minimize noise
-# Maximize distance between robot and dog
-# Robot must avoid obstacles
-# Minimize dog stress
+### Robot/Agent actions
+* Robot chassis: Spin left, spin right, forward, backward, left, right
+* Robot camera: pan left/right, tilt up/down
 
-# World Description
-# Flat world
-# Dog moves around environment randomly
-# Dog runs away from robot if within x pixels
-# Objects: Robot, Dog, Obstacles
-# World functions:
-# recording_dog
+### Agent reward policy
+* Maximize "recording" time (dog in camera view)
+* Minimize dog stress
 
-# World Variables
+### Robot Environment Description
+* 2D environment with 3D properties such as surface height
+* Dog moves around environment randomly
+* Dog runs away from robot if within x pixels
+* Objects in World: Robot, Dog, Obstacles
 
-# Robot Methods:
-# Spin left
-# Spin right
-# Drive straight
-# Drive backward
-# Turn left
-# Turn right
-# Camera pan left
-# Camera pan right
+# Robot Class
 
-# Robot Functions:
-# dog_visible: returns boolean, true if dog in direct line of robot camera
-# robot_moving: boolean, true if any robot movement methods are active
-# dog_proximity: returns distance to dog
+## Robot Methods:
+* spin_left: right motors forward, left motors backward
+* spin_right: left motors forward, right motors backward
+* drive_straight: all motors forward evenly
+* drive_backward: all motors backward evenly
+* turn_left: all motors forward, left motors slowed
+* turn_right: all motors forward, right motors slowed
+* pan_left: move pan servo left 1 degree
+* pan_right: move pan servo right 1 degree
+* tilt_up: move tilt servo up 1 degree
+* tilt_down: move tilt servo down 1 degree
+* record_dog: time_recorded += 1
 
-# Robot Reward/Penalty Methods/Function/Variables
+## Robot Functions:
+* dog_visible: returns boolean, true if dog in direct line of robot camera
+* dog_proximity: returns distance to dog
+* robot_moving: boolean, true if any robot movement methods are active except record_dog
 
-# Dog Methods:
-# manage_stress: if robot_visible and robot_moving +1 if within 10 feet, +3 if within 5 feet, if 60 minutes since no
-# activity then -1
-# dog_flee: use stress_level to determine new distance from robot and sensitivity to robot proximity, stress_level + 5
+## Robot Variables
+* time_recorded: int
 
-# Dog Functions:
-# robot_visible: returns boolean, true if robot is in direct line of sight of dog
-# robot_proximity: returns distance to robot
+# Dog Class
 
-# Dog Variables
-# stress_level: range(0, 10)
-# stress_activity: int, time since last stress activity
+## Dog Methods:
+* manage_stress: if robot_visible and robot_moving +1 if within x feet, +3 if within x - 5 feet, if t time since no activity then -1
+* dog_flee: dog moves away from robot to minimum stress_level * 5 feet, stress_level += 5
+
+## Dog Functions:
+* robot_visible: returns boolean, true if robot is in direct line of sight of dog
+* robot_proximity: returns distance to robot
+
+## Dog Variables
+* stress_level: range(0, 10)
+* stress_activity: int, time since last stress activity
