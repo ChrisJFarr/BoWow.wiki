@@ -9,7 +9,9 @@
 * Run the application with the selected SD card and the image just downloaded. First Write and then Verify
 * YAY! Its flashed..
 * Now turn it on in the PI
-* 
+* Connect to the internet before trying to install or update anything
+* Open the terminal and run the following command "sudo raspi-config", this will be to setup the keyboard and the timezone
+* Run the following command to update all the programs or whatevs "sudo apt-get update && sudo apt-get upgrade"
 
 ## Actual Links Used for Server Setup
 
