@@ -36,11 +36,6 @@
   - To allow apache2 access to the server files navigate to the current folder "cd /etc/apache2/"
     -- Edit the file and in the <directory> tag locate "var/www" and use this command to edit that line "sudo nano 000-
        default.conf" to your new folder
-* Make your apache2 root folder accessible by all (poses a potential security risk, need to investigate this); following 
-  commands can be used for that: 
-  - `sudo chown pi /var/www/html` (makes the linux user, owner of the folder... possible not needed)
-  - `sudo chmod u+x /var/www/html` (makes it accessible linux user with execute permission... possibly not needed)
-  - `sudo chmod 777 -R /var/www/html` (gives read/write/execute permission for the folder to all users)
 * In this folder create the php file from git code. This is what will process the input received from the POST android 
   request.
 * Create android app with the git code.
