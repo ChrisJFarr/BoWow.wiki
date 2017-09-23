@@ -28,11 +28,21 @@
   - Type ifconfig in the linux terminal to get ip address for your machine
   - Go to `http://xxx.xxx.x.xxx` (the ip address) in the web browser of a different machine on the same network and verify 
     that the index page is opened.
-* Make your apache2 root folder accessible by all (poses a potential security risk, need to investigate this); following commands can be used for that: 
+* Make a different folder as your apache2 root foler
+  - To change root folder from /var/www/html/ to the current folder. Use this command to navigate to where the 
+    configuration file is located "cd /etc/apache2/sites-enabled/"
+    -- Edit the file to change to the different folder "sudo nano 000-default.conf" and change /var/www/html to your 
+       folder
+  - To allow apache2 access to the server files navigate to the current folder "cd /etc/apache2/"
+    -- Edit the file and in the <directory> tag locate "var/www" and use this command to edit that line "sudo nano 000-
+       default.conf" to your new folder
+* Make your apache2 root folder accessible by all (poses a potential security risk, need to investigate this); following 
+  commands can be used for that: 
   - `sudo chown pi /var/www/html` (makes the linux user, owner of the folder... possible not needed)
   - `sudo chmod u+x /var/www/html` (makes it accessible linux user with execute permission... possibly not needed)
   - `sudo chmod 777 -R /var/www/html` (gives read/write/execute permission for the folder to all users)
-* In this folder create the php file from git code. This is what will process the input received from the POST android request.
+* In this folder create the php file from git code. This is what will process the input received from the POST android 
+  request.
 * Create android app with the git code.
 * For various requests enter the following urls:
   - GET:  `http://xxx.xxx.x.xxx/<text_file_name>.txt` OR `http://xxx.xxx.x.xxx/<json_file_name>.json`
