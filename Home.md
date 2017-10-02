@@ -13,6 +13,8 @@
 * Open the terminal and run the following command "sudo raspi-config", this will be to setup the keyboard and the timezone
 * Run the following command to update all the programs or whatevs "sudo apt-get update && sudo apt-get upgrade"
 
+[[Backup Pi Image|https://lifehacker.com/how-to-clone-your-raspberry-pi-sd-card-for-super-easy-r-1261113524]]
+
 ## Actual Links Used for Server Setup
 
 [[Server Version Apache|https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md]]
@@ -49,8 +51,6 @@
 Go to this link to view proposed ui: [[Request-Response UI Mock|https://pr.to/B478GA/]]
 
 ### Other Useful resources:
-
-[[Backup Pi Image|https://lifehacker.com/how-to-clone-your-raspberry-pi-sd-card-for-super-easy-r-1261113524]]
 
 [[SO:How to interract android applications with a raspberry PI …?|https://stackoverflow.com/questions/15069857/how-to-interract-android-applications-with-a-raspberry-pi]]
 
