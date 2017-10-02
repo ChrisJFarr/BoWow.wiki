@@ -50,6 +50,8 @@ Go to this link to view proposed ui: [[Request-Response UI Mock|https://pr.to/B4
 
 ### Other Useful resources:
 
+[[Backup Pi Image|https://lifehacker.com/how-to-clone-your-raspberry-pi-sd-card-for-super-easy-r-1261113524]]
+
 [[SO:How to interract android applications with a raspberry PI …?|https://stackoverflow.com/questions/15069857/how-to-interract-android-applications-with-a-raspberry-pi]]
 
 [[Raspberry Pi Android App Communication|http://www.instructables.com/id/Raspberry-Pi-Android-App-communication/]]
