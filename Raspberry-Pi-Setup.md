@@ -1,4 +1,4 @@
-## Raspberry Pi Initial Setup
+# Raspberry Pi (Initial) Setup
 
 ## Installing raspbian and setting up
 
