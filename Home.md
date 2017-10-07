@@ -3,17 +3,15 @@
 ## [Raspberry Pi Setup](https://github.com/ChrisJFarr/BoWow/wiki/Raspberry-Pi-Setup)
 ## Installing raspbian and setting up
 
-
+## Android Application
+[Android App Wiki](https://github.com/ChrisJFarr/BoWow/wiki/Android-App-Wiki)
+### Android App Wiki Contents
+* Process for getting the android app connecting with the Pi
+* Prototype Screens
+* Other Android app useful resources
 
 ### Other Useful resources:
 
-[[SO:How to interract android applications with a raspberry PI …?|https://stackoverflow.com/questions/15069857/how-to-interract-android-applications-with-a-raspberry-pi]]
-
-[[Raspberry Pi Android App Communication|http://www.instructables.com/id/Raspberry-Pi-Android-App-communication/]]
-
-[[Python Raspberry Pi REST API|https://www.jeremymorgan.com/tutorials/python-tutorials/how-to-rest-api-python/]]
-
-Potential  client-server framework that could be used [[Retrofit|http://square.github.io/retrofit/]]
 
 ### Raspberry Pi Video/picamera Python
 
