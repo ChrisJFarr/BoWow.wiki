@@ -1,0 +1,29 @@
+
+## Process for getting the android app connecting with the Pi:
+
+* Install php on rapbian with the following command: `sudo apt-get install php php-mysql`
+* Restart the apache2 server: `sudo service apache2 restart`  
+* Verify that the apache2 server is running and can be accessed remotely. 
+  - Open `http://localhost` in any web browser and it should display the apache index page. 
+  - Type ifconfig in the linux terminal to get ip address for your machine
+  - Go to `http://xxx.xxx.x.xxx` (the ip address) in the web browser of a different machine on the same network and verify 
+    that the index page is opened.
+* Make a different folder as your apache2 root foler
+  - To change root folder from /var/www/html/ to the current folder. Use this command to navigate to where the 
+    configuration file is located "cd /etc/apache2/sites-enabled/"
+    -- Edit the file to change to the different folder "sudo nano 000-default.conf" and change /var/www/html to your 
+       folder
+  - To allow apache2 access to the server files navigate to the current folder "cd /etc/apache2/"
+    -- Edit the file and in the <directory> tag locate "var/www" and use this command to edit that line "sudo nano 000-
+       default.conf" to your new folder
+* Checkout your git branch with this command:
+  - "git clone -b <branch_name> --single-branch https://github.com/ChrisJFarr/BoWow.git"
+* In this folder create the php file from git code. This is what will process the input received from the POST android 
+  request.
+* Create android app with the git code.
+* For various requests enter the following urls:
+  - GET:  `http://xxx.xxx.x.xxx/<text_file_name>.txt` OR `http://xxx.xxx.x.xxx/<json_file_name>.json`
+  - POST: `http://xxx.xxx.x.xxx/<php_file_name>.php`
+
+## Prototype screens
+Go to this link to view proposed ui: [[Request-Response UI Mock|https://pr.to/B478GA/]]
