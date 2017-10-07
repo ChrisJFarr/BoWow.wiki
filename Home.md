@@ -1,15 +1,15 @@
 # Welcome to the BowWow wiki!
 
 * ## Raspberry Pi Setup Instructions
-* [Raspberry Pi Setup](https://github.com/ChrisJFarr/BoWow/wiki/Raspberry-Pi-Setup)
+[Raspberry Pi Setup](https://github.com/ChrisJFarr/BoWow/wiki/Raspberry-Pi-Setup)
 
 
 * ### Raspberry Pi Setup Contents
-*  Installing Raspbian and setting up
+1.   Installing Raspbian and setting up
 
 
-## Android Mobile Application
-* [Android Mobile App Wiki](https://github.com/ChrisJFarr/BoWow/wiki/Android-Mobile-App-Wiki)
+* ## Android Mobile Application
+[Android Mobile App Wiki](https://github.com/ChrisJFarr/BoWow/wiki/Android-Mobile-App-Wiki)
 
 
 ### Android Mobile App Wiki Contents
