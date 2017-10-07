@@ -1,10 +1,10 @@
 # Welcome to the BowWow wiki!
 
-1. ## Raspberry Pi Setup Instructions
+* ## Raspberry Pi Setup Instructions
 * [Raspberry Pi Setup](https://github.com/ChrisJFarr/BoWow/wiki/Raspberry-Pi-Setup)
 
 
-a. ### Raspberry Pi Setup Contents
+* ### Raspberry Pi Setup Contents
 *  Installing Raspbian and setting up
 
 
