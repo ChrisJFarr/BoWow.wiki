@@ -1,3 +1,4 @@
+# Welcome to BoWow's Android App Wiki
 
 ## Process for getting the android app connecting with the Pi:
 
@@ -27,3 +28,13 @@
 
 ## Prototype screens
 Go to this link to view proposed ui: [[Request-Response UI Mock|https://pr.to/B478GA/]]
+
+## Other Android app useful resources
+
+[[SO:How to interract android applications with a raspberry PI …?|https://stackoverflow.com/questions/15069857/how-to-interract-android-applications-with-a-raspberry-pi]]
+
+[[Raspberry Pi Android App Communication|http://www.instructables.com/id/Raspberry-Pi-Android-App-communication/]]
+
+[[Python Raspberry Pi REST API|https://www.jeremymorgan.com/tutorials/python-tutorials/how-to-rest-api-python/]]
+
+Potential  client-server framework that could be used [[Retrofit|http://square.github.io/retrofit/]]
