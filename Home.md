@@ -21,7 +21,7 @@
     -- Edit the file and in the <directory> tag locate "var/www" and use this command to edit that line "sudo nano 000-
        default.conf" to your new folder
 * Checkout your git branch with this command:
-  - "git clone -b <branch_name> --single-branch https://github.com/ChrisJFarr/BowWow.git"
+  - "git clone -b <branch_name> --single-branch https://github.com/ChrisJFarr/BoWow.git"
 * In this folder create the php file from git code. This is what will process the input received from the POST android 
   request.
 * Create android app with the git code.
