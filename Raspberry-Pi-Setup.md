@@ -13,8 +13,6 @@
 * Open the terminal and run the following command "sudo raspi-config", this will be to setup the keyboard and the timezone
 * Run the following command to update all the programs or whatevs "sudo apt-get update && sudo apt-get upgrade"
 
-[[Backup Pi Image|https://lifehacker.com/how-to-clone-your-raspberry-pi-sd-card-for-super-easy-r-1261113524]]
-
 ## Actual Links Used for Server Setup
 
 [[Server Version Apache|https://www.raspberrypi.org/documentation/remote-access/web-server/apache.md]]
@@ -22,5 +20,9 @@
 [[Server Setup|http://my-music.mine.nu/images/rpi_raspianwheezy_setup.pdf]]
 
 
-## Raspberry Pi Image Storing
+## Raspberry Pi (Backup) Image Storing
 ## Restore Raspberry Pi from Image
+### todo Document steps for image storing process using link below
+[[Backup Pi Image|https://lifehacker.com/how-to-clone-your-raspberry-pi-sd-card-for-super-easy-r-1261113524]]
+
+
