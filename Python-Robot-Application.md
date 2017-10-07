@@ -1,4 +1,4 @@
-# Welcome to BoWow's Robot Wiki
+# Welcome to BoWow's Python Robot Application Wiki
 
 ## Table of Contents
 *  ### Installing Arduino on Raspberry Pi
