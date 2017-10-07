@@ -1,17 +1,24 @@
 # Welcome to the BowWow wiki!
 
-## [Raspberry Pi Setup](https://github.com/ChrisJFarr/BoWow/wiki/Raspberry-Pi-Setup)
-## Installing raspbian and setting up
+## Raspberry Pi Setup Instructions
+* [Raspberry Pi Setup](https://github.com/ChrisJFarr/BoWow/wiki/Raspberry-Pi-Setup)
+
+
+### Raspberry Pi Setup Contents
+*  Installing Raspbian and setting up
+
 
 ## Android Application
-[Android App Wiki](https://github.com/ChrisJFarr/BoWow/wiki/Android-App-Wiki)
+* [Android App Wiki](https://github.com/ChrisJFarr/BoWow/wiki/Android-App-Wiki)
+
+
 ### Android App Wiki Contents
 * Process for getting the android app connecting with the Pi
 * Prototype Screens
 * Other Android app useful resources
 
-### Other Useful resources:
 
+### Other Useful resources:
 
 ### Raspberry Pi Video/picamera Python
 
