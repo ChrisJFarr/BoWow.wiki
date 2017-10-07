@@ -1,6 +1,6 @@
-# Raspberry Pi (Initial) Setup
+# Raspberry Pi Setup
 
-## Installing raspbian and setting up
+## Installing Raspbian and initial set up
 
 * Put the SD card in your windows machine (Well if you are using the windows OS)
 * Get the latest raspbian image from this page [[Download Rapbian|https://www.raspberrypi.org/downloads/]]
