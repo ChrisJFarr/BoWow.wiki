@@ -42,6 +42,8 @@
 
 [[Arduino motor control code|https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/arduino-code]]
 
+[[Using a motor shield for all motor/servo controls|https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/faq]]
+
 ### Object Tracking
 [[Object Tracking using OpenCV|https://www.learnopencv.com/object-tracking-using-opencv-cpp-python/]]
 
