@@ -40,6 +40,8 @@
 
 [[Arduino motor guide|https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/breadboard-layout]]
 
+[[Arduino motor control code|https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/arduino-code]]
+
 ### Object Tracking
 [[Object Tracking using OpenCV|https://www.learnopencv.com/object-tracking-using-opencv-cpp-python/]]
 
