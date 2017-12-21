@@ -42,6 +42,10 @@
 
 [[Arduino motor control code|https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/arduino-code]]
 
+### Adafruit Motor Shield
+
+[[Adafruit motor shield documentation|https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino]]
+
 [[Using a motor shield for all motor/servo controls|https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/faq]]
 
 ### Object Tracking
