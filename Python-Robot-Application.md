@@ -35,6 +35,7 @@
 
 ### Uno/Pi/Python
 [[Control your Arduino via Python with your Raspberry Pi|http://www.akeric.com/blog/?p=2420]]
+
 [[Arduino motor guide|https://learn.adafruit.com/adafruit-arduino-lesson-13-dc-motors/breadboard-layout]]
 
 ### Object Tracking
