@@ -25,4 +25,5 @@
 ### todo Document steps for image storing process using link below
 [[Backup Pi Image|https://lifehacker.com/how-to-clone-your-raspberry-pi-sd-card-for-super-easy-r-1261113524]]
 
-
+### Alternate Raspberry Pi Documentation
+[[Build REST API|http://www.robert-drummond.com/2013/05/08/how-to-build-a-restful-web-api-on-a-raspberry-pi-in-javascript-2/]]
