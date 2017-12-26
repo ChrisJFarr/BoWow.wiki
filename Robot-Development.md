@@ -1,4 +1,4 @@
-## Robot First Steps
+## Robot Development Steps
 
 1. [[Camera Control|https://github.com/ChrisJFarr/BoWow/tree/master/python_app/mouse_control]]
 * Developed mouse control of camera pan/tilt without video feed on windows
