@@ -8,3 +8,5 @@
 * Only one speed, currently near max speed
 3. (In progress) Drive Functions
 * Standardizing movement of robot to a finite set of functions
+* Rotate: int input for degrees to turn
+* Drive: boolean forward input for direction and int distance for inches to drive
