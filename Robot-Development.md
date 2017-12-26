@@ -6,3 +6,5 @@
 * Developed keyboard control of robot on windows, then on linux (Raspberry Pi)
 * Robot can move forward, backward, spin left, spin right, turn left while driving, and turn left while driving
 * Only one speed, currently near max speed
+3. (In progress) Drive Functions
+* Standardizing movement of robot to a finite set of functions
