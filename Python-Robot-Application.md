@@ -18,6 +18,8 @@
 
 [[Recording and streaming check second answer|https://raspberrypi.stackexchange.com/questions/27041/record-and-stream-video-from-camera-simultaneously]]
 
+[[Web cam interface API|http://www.raspberry-pi-geek.com/Archive/2016/15/Using-the-RPi-Cam-Web-Interface]]
+
 ### Feeding camera stream into python app
 
 [[open cv and picamera|http://picamera.readthedocs.io/en/release-1.10/recipes1.html]]
