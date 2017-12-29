@@ -16,6 +16,7 @@
 
 [[Playing video on Raspberry Pi||https://www.raspberrypi.org/documentation/usage/video/]]
 
+[[Recording and streaming check second answer|https://raspberrypi.stackexchange.com/questions/27041/record-and-stream-video-from-camera-simultaneously]]
 
 ### Feeding camera stream into python app
 
