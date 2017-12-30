@@ -20,6 +20,8 @@
 
 [[Web cam interface API|http://www.raspberry-pi-geek.com/Archive/2016/15/Using-the-RPi-Cam-Web-Interface]]
 
+[[Streaming picamera using pygame|https://stackoverflow.com/questions/27805077/display-io-stream-from-raspberry-pi-camera-as-video-in-pygame]]
+
 ### Feeding camera stream into python app
 
 [[open cv and picamera|http://picamera.readthedocs.io/en/release-1.10/recipes1.html]]
