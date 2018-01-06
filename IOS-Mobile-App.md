@@ -1,0 +1,2 @@
+## Bluetooth connection
+[[Bluetooth Overview..Oracle|http://www.oracle.com/technetwork/articles/javame/index-156193.html]]
