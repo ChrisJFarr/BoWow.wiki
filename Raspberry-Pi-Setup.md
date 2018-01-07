@@ -27,3 +27,6 @@
 
 ### Alternate Raspberry Pi Documentation
 [[Build REST API|http://www.robert-drummond.com/2013/05/08/how-to-build-a-restful-web-api-on-a-raspberry-pi-in-javascript-2/]]
+
+## Raspberry Pi Server Misc
+[[Setup Raspberry Pi Web Server alternative|http://raspberrywebserver.com/serveradmin/get-your-raspberry-pi-web-site-on-line.html]]
