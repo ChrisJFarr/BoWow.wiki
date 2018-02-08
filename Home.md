@@ -14,4 +14,4 @@
 * [Python Robot App Wiki](https://github.com/ChrisJFarr/BoWow/wiki/Python-Robot-Application)
 
 ## Misc Tutorials
-* [Scotch Tutorials](https://scotch.io/tutorials)
+* [Scotch Tutorials|https://scotch.io/tutorials]
