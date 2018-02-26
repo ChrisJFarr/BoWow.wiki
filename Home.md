@@ -15,4 +15,4 @@
 
 ## Misc Tutorials
 * [Scotch Tutorials](https://scotch.io/tutorials)
-* [Streaming Video in Browser](https://scotch.io/tutorials/build-a-distributed-streaming-system-with-apache-kafka-and-python)
+* [Streaming Video in Browser Flask](https://blog.miguelgrinberg.com/post/video-streaming-with-flask)
