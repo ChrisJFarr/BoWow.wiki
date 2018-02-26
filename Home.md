@@ -15,4 +15,4 @@
 
 ## Misc Tutorials
 * [Scotch Tutorials](https://scotch.io/tutorials)
-* [Streaming Video in Browser Flask](https://blog.miguelgrinberg.com/post/video-streaming-with-flask)
+* [Streaming Video with Flask](https://blog.miguelgrinberg.com/post/video-streaming-with-flask)
