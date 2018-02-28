@@ -1,4 +1,4 @@
-# Welcome to the BowWow wiki!
+# Welcome to the BoWow wiki!
 
 ## [Raspberry Pi Setup](https://github.com/ChrisJFarr/BoWow/wiki/Raspberry-Pi-Setup)
 * [Installing Raspbian and initial set up](https://github.com/ChrisJFarr/BoWow/wiki/Raspberry-Pi-Setup#installing-raspbian-and-initial-set-up)
